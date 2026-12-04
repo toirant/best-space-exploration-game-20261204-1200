@@ -1,0 +1,28 @@
+/* VOIDLIGHT — page chrome around the canvas. The game is the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04060f;
+  height: 100%;
+  overflow: hidden;
+}
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #04060f;
+}
+#game {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  background: #04060f;
+  cursor: crosshair;
+}
+#fallback {
+  display: none;
+  color: #cfe0f5;
+  font: 14px system-ui, sans-serif;
+  text-align: center;
+}
